@@ -1,0 +1,12 @@
+hourya/
+build/
+install/
+log/
+results/*
+data/complet/
+data/*/*.world
+data/*/requetes_*
+data/*/derniere_pose.json
+data/*/lumiere
+data/site_actif
+__pycache__/

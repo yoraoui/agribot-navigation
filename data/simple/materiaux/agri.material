@@ -1,0 +1,528 @@
+material Agri/sol
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture sol.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/carrelage
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture carrelage.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/bois
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture bois.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles0
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles0.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles1
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles1.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles2
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles2.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles3
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles3.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles4
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles4.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles5
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles5.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles6
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles6.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles7
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles7.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles8
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles8.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles9
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles9.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles10
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles10.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles11
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles11.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles12
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles12.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles13
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles13.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles14
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles14.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles15
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles15.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles16
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles16.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles17
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles17.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles18
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles18.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/feuilles19
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture feuilles19.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/affiche0
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture affiche0.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/affiche1
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture affiche1.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/affiche2
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture affiche2.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/affiche3
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture affiche3.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/affiche4
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture affiche4.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/affiche5
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture affiche5.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/affiche6
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture affiche6.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/affiche7
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture affiche7.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/affiche8
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture affiche8.png
+        filtering trilinear
+      }
+    }
+  }
+}
+material Agri/affiche9
+{
+  technique
+  {
+    pass
+    {
+      ambient 1 1 1 1
+      diffuse 1 1 1 1
+      texture_unit
+      {
+        texture affiche9.png
+        filtering trilinear
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+# Refait l'installation du README sur un Ubuntu 22.04 neuf, sans carte graphique, puis lance une mission.
+name: Installation et mission
+on: [push, workflow_dispatch]
+jobs:
+  test:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: ROS 2 Humble (étape 2)
+        run: |
+          sudo apt-get update && sudo apt-get install -y software-properties-common curl git xvfb
+          sudo add-apt-repository -y universe
+          export V=$(curl -s https://api.github.com/repos/ros-infrastructure/ros-apt-source/releases/latest | grep -F tag_name | cut -d'"' -f4)
+          curl -L -o /tmp/ros2.deb "https://github.com/ros-infrastructure/ros-apt-source/releases/download/${V}/ros2-apt-source_${V}.jammy_all.deb"
+          sudo dpkg -i /tmp/ros2.deb
+          sudo apt-get update && sudo apt-get install -y ros-humble-desktop
+      - name: Gazebo et outils (étape 3)
+        run: sudo apt-get install -y ros-humble-gazebo-ros-pkgs python3-colcon-common-extensions python3-venv python3-pip
+      - name: Projet (étape 4)
+        run: ./installer.sh
+      - name: Mission (étape 5)
+        shell: bash
+        run: |
+          source env.sh
+          LIBGL_ALWAYS_SOFTWARE=1 timeout 900 xvfb-run -a -s "-screen 0 1280x800x24" ros2 launch agribot_nav mission.launch.py but:="va au tracteur" gui:=false | tee sortie.txt
+          grep -q 'Arrivé' sortie.txt
